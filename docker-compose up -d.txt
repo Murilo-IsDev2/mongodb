@@ -1,0 +1,37 @@
+docker-compose up -d
+
+db.createCollection("cursos")
+
+db.cursos.insertMany([
+{"nome": "Inteligência Artificial"},
+{ nome: "Engenharia de Dados" },
+{ nome: "Programação I" } 
+
+])
+
+db.createCollection("materias")
+
+db.mateiras.insertMany ([
+{nome: "Programação I", curso: "Inteligência Artificial"},
+{nome: "Cálculo", curso: "Engenharia de Dados"},
+{nome: "Web I", curso: "Programação I"}
+
+])
+
+
+
+
+idade curso nome - professor2(materia)  aluno2(curso)
+
+db.createCollection("alunos")
+
+db.alunos.insertMany([
+	{nome: "Mauricin", idade: "27", curso: "Inteligência Artificial"},
+	{nome: "Pedrão", idade: "19", curso: "Engenharia de Dados"}
+])
+
+db.createCollection("professores")
+db.professores.insertMany([
+	{nome: "Rafael", idade: "34", materia: "Web I"},
+	{nome: "Juliana", idade: "45", materia: "Cálculo"}
+])
